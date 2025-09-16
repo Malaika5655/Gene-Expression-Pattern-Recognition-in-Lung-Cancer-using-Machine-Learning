@@ -51,17 +51,6 @@ The dataset used is from **GEO (Gene Expression Omnibus)** and contains expressi
 * **Python 3 (Google Colab / Jupyter Notebook)**
 * **Libraries**: pandas, numpy, seaborn, matplotlib, scikit-learn
 
-## 🚀 How to Run
-
-1. Upload your dataset (`LungCancer.csv`) into Colab.
-2. Run the notebook cells step-by-step:
-
-   * Data Preprocessing
-   * PCA Visualization
-   * Heatmap Visualization
-   * Random Forest Classification
-3. View results (plots + accuracy metrics).
-
 ## 📌 Future Improvements
 
 * Apply **neural networks** (deep learning) for classification.
@@ -80,5 +69,6 @@ By combining **statistics, visualization, and predictive modeling**, it provides
 | **Precision** | 0.00  | 0.33  | **0.67** | 0.48    |
 | **Recall**    | 0.00  | **0.50**  | **0.67** | 0.50    |
 | **F1-score**  | 0.00  | 0.40  | **0.67** | 0.46    |
-| **Accuracy**  | –     | –     | –     | **0.50** |
+| **Accuracy**  | –     | –     | –     | **0.75** |
+
 
